@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "prod1",
+      "description": "A cool blue gadget on a desk",
+      "imageUrl": "https://images.unsplash.com/photo-1758429890771-ed3d09a17abc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibHVlJTIwZ2FkZ2V0fGVufDB8fHx8MTc1OTU3Nzg1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue gadget"
+    },
+    {
+      "id": "prod2",
+      "description": "A stylish purple accessory",
+      "imageUrl": "https://images.unsplash.com/photo-1581003989510-ba20094d343c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwdXJwbGUlMjBhY2Nlc3Nvcnl8ZW58MHx8fHwxNzU5NTc3ODU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "purple accessory"
+    },
+    {
+      "id": "prod3",
+      "description": "An elegant white electronic device",
+      "imageUrl": "https://images.unsplash.com/photo-1584763320331-827ddcf06bb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3aGl0ZSUyMGVsZWN0cm9uaWN8ZW58MHx8fHwxNzU5NTc3ODU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white electronic"
+    },
+    {
+      "id": "prod4",
+      "description": "A modern black appliance",
+      "imageUrl": "https://images.unsplash.com/photo-1606160596443-2b028160310b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxibGFjayUyMGFwcGxpYW5jZXxlbnwwfHx8fDE3NTk1Nzc4NTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black appliance"
+    },
+    {
+      "id": "prod5",
+      "description": "A vibrant red kitchen tool",
+      "imageUrl": "https://images.unsplash.com/photo-1542331325-bebfc9b990d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWQlMjBraXRjaGVufGVufDB8fHx8MTc1OTU3Nzg1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red kitchen"
+    },
+    {
+      "id": "prod6",
+      "description": "A green outdoor gear item",
+      "imageUrl": "https://images.unsplash.com/photo-1578502228739-3726d0db087c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxncmVlbiUyMG91dGRvb3J8ZW58MHx8fHwxNzU5NTc3ODU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green outdoor"
+    }
+  ]
 }
